@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-01T03:27:22.985Z",
+  "updated": "2026-12-01T21:47:59.386Z",
   "channelId": "UCQZv6ak1WpuZLoqz0FT1aqg",
   "items": [
     {
-      "id": "ZnfLxS4UBBk",
-      "title": "Fešáci vs H.O.V.N.A. SPORT 30.11.2026",
-      "thumbnail": "https://i.ytimg.com/vi/ZnfLxS4UBBk/mqdefault.jpg?v=6b0df84b",
+      "id": "zByKqo8HfMs",
+      "title": "Polar Bears vs Beavers HOBBY FIRE",
+      "thumbnail": "https://i.ytimg.com/vi/zByKqo8HfMs/mqdefault.jpg",
+      "isLive": true,
+      "publishedAt": "2026-12-01T20:58:16Z"
+    },
+    {
+      "id": "VUW7EG7PJhg",
+      "title": "Soldiers vs Zbraslav SUPER 1.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/VUW7EG7PJhg/mqdefault.jpg?v=f",
       "isLive": false,
-      "publishedAt": "2026-11-30T20:16:05Z"
+      "publishedAt": "2026-12-01T20:21:39Z"
+    },
+    {
+      "id": "V1RIS3YqMjs",
+      "title": "PLATIDLO vs Papoušci HOBBY FIRE 01.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/V1RIS3YqMjs/mqdefault.jpg?v=e",
+      "isLive": false,
+      "publishedAt": "2026-12-01T19:26:19Z"
+    },
+    {
+      "id": "WfJAQ0eidPc",
+      "title": "KV vs Vikings HOBBY ICE 1.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/WfJAQ0eidPc/mqdefault.jpg?v=13",
+      "isLive": false,
+      "publishedAt": "2026-12-01T18:46:25Z"
+    },
+    {
+      "id": "EYUgfnzIL6U",
+      "title": "PHM All-stars November 2026",
+      "thumbnail": "https://i.ytimg.com/vi/EYUgfnzIL6U/mqdefault.jpg",
+      "isLive": false,
+      "publishedAt": "2026-12-01T12:58:42Z"
     },
     {
       "id": "vZOySYl2HMo",
       "title": "Spiders vs Traverzáci HOBBY ICE 30.11.2026",
-      "thumbnail": "https://i.ytimg.com/vi/vZOySYl2HMo/mqdefault.jpg?v=6b0df825",
+      "thumbnail": "https://i.ytimg.com/vi/vZOySYl2HMo/mqdefault.jpg",
       "isLive": false,
-      "publishedAt": "2026-11-30T20:19:13Z"
+      "publishedAt": "2026-12-01T10:10:58Z"
     },
     {
-      "id": "wRXuv3DTUxw",
-      "title": "REX vs Ducks Sport SPORT 30.11.2026",
-      "thumbnail": "https://i.ytimg.com/vi/wRXuv3DTUxw/mqdefault.jpg?v=6b0df811",
+      "id": "ZnfLxS4UBBk",
+      "title": "Fešáci vs H.O.V.N.A. SPORT 30.11.2026",
+      "thumbnail": "https://i.ytimg.com/vi/ZnfLxS4UBBk/mqdefault.jpg",
       "isLive": false,
-      "publishedAt": "2026-11-30T19:49:00Z"
-    },
-    {
-      "id": "ZSUZJBKGx10",
-      "title": "Renegades vs Chiefs SUPER 30.11.2026",
-      "thumbnail": "https://i.ytimg.com/vi/ZSUZJBKGx10/mqdefault.jpg?v=6b0df7f3",
-      "isLive": false,
-      "publishedAt": "2026-11-30T18:51:13Z"
-    },
-    {
-      "id": "dBpPxcgFoMs",
-      "title": "Dragons vs Rekreanti KLASIK 30.11.2026",
-      "thumbnail": "https://i.ytimg.com/vi/dBpPxcgFoMs/mqdefault.jpg?v=6b0df7dd",
-      "isLive": false,
-      "publishedAt": "2026-11-30T18:47:06Z"
-    },
-    {
-      "id": "VLsTCFCrqg0",
-      "title": "Kosti vs Berkut SUPER 30.11.2026",
-      "thumbnail": "https://i.ytimg.com/vi/VLsTCFCrqg0/mqdefault.jpg?v=6b0df7bf",
-      "isLive": false,
-      "publishedAt": "2026-11-30T18:38:01Z"
-    },
-    {
-      "id": "NXGpUSP6r60",
-      "title": "Papoušci vs Polar Bears HOBBY FIRE 29.11.2026",
-      "thumbnail": "https://i.ytimg.com/vi/NXGpUSP6r60/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-11-30T08:37:09Z"
+      "publishedAt": "2026-12-01T09:52:46Z"
     }
   ]
 }
