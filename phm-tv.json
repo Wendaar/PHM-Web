@@ -1,7 +1,42 @@
 {
-  "updated": "2026-12-05T09:40:37.001Z",
+  "updated": "2026-12-05T18:34:31.032Z",
   "channelId": "UCQZv6ak1WpuZLoqz0FT1aqg",
   "items": [
+    {
+      "id": "PKGlhg_BxQc",
+      "title": "PHM Week recap 05.12.2026 - SUPER",
+      "thumbnail": "https://i.ytimg.com/vi/PKGlhg_BxQc/mqdefault.jpg",
+      "isLive": false,
+      "publishedAt": "2026-12-05T15:58:56Z"
+    },
+    {
+      "id": "IrDUba8p9Cc",
+      "title": "PHM Week recap 05.12.2026 - SPORT",
+      "thumbnail": "https://i.ytimg.com/vi/IrDUba8p9Cc/mqdefault.jpg",
+      "isLive": false,
+      "publishedAt": "2026-12-05T15:58:54Z"
+    },
+    {
+      "id": "PwrghYcxp1c",
+      "title": "PHM Week recap 05.12.2026 - KLASIK",
+      "thumbnail": "https://i.ytimg.com/vi/PwrghYcxp1c/mqdefault.jpg",
+      "isLive": false,
+      "publishedAt": "2026-12-05T15:58:53Z"
+    },
+    {
+      "id": "PK97g_6yFGY",
+      "title": "PHM Week recap 05.12.2026 - HOBBY ICE",
+      "thumbnail": "https://i.ytimg.com/vi/PK97g_6yFGY/mqdefault.jpg",
+      "isLive": false,
+      "publishedAt": "2026-12-05T15:58:50Z"
+    },
+    {
+      "id": "GmWkT_EWojw",
+      "title": "PHM Week recap 05.12.2026 - HOBBY FIRE",
+      "thumbnail": "https://i.ytimg.com/vi/GmWkT_EWojw/mqdefault.jpg",
+      "isLive": false,
+      "publishedAt": "2026-12-05T15:58:48Z"
+    },
     {
       "id": "ZrLhV2e1w9c",
       "title": "Legio vs Justice FLLH 03.12.2026",
@@ -15,41 +50,6 @@
       "thumbnail": "https://i.ytimg.com/vi/UAsFPXDxkWI/mqdefault.jpg",
       "isLive": false,
       "publishedAt": "2026-12-03T11:07:55Z"
-    },
-    {
-      "id": "YtZO9bWfo14",
-      "title": "Golden Bears vs Scorpions KLASIK 02.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/YtZO9bWfo14/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-03T10:13:22Z"
-    },
-    {
-      "id": "-svJTAwAKRo",
-      "title": "Voholto vs Pigeons SPORT 02.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/-svJTAwAKRo/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-03T10:04:22Z"
-    },
-    {
-      "id": "ys5FiDDUV4k",
-      "title": "Roosters vs Heyoka SPORT 02.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/ys5FiDDUV4k/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-03T08:40:23Z"
-    },
-    {
-      "id": "8ogh4VEntWA",
-      "title": "Caesars vs Car-Back KLASIK 02.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/8ogh4VEntWA/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-03T08:13:39Z"
-    },
-    {
-      "id": "cKzJ8ETDqBc",
-      "title": "Cheza vs Office Rats SPORT 02.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/cKzJ8ETDqBc/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-03T07:10:00Z"
     }
   ]
 }
