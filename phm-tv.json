@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-05T18:34:31.032Z",
+  "updated": "2026-12-06T00:43:26.199Z",
   "channelId": "UCQZv6ak1WpuZLoqz0FT1aqg",
   "items": [
+    {
+      "id": "3bpiAAX6Orw",
+      "title": "Novinky ze světa PHM Cupu!",
+      "thumbnail": "https://i.ytimg.com/vi/3bpiAAX6Orw/mqdefault.jpg",
+      "isLive": false,
+      "publishedAt": "2026-12-05T20:54:13Z"
+    },
     {
       "id": "PKGlhg_BxQc",
       "title": "PHM Week recap 05.12.2026 - SUPER",
@@ -43,13 +50,6 @@
       "thumbnail": "https://i.ytimg.com/vi/ZrLhV2e1w9c/mqdefault.jpg",
       "isLive": false,
       "publishedAt": "2026-12-04T09:27:04Z"
-    },
-    {
-      "id": "UAsFPXDxkWI",
-      "title": "Rozhovor s jednatelem společnosti Tejpy.cz!",
-      "thumbnail": "https://i.ytimg.com/vi/UAsFPXDxkWI/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-03T11:07:55Z"
     }
   ]
 }
