@@ -1,7 +1,42 @@
 {
-  "updated": "2026-12-06T08:27:50.912Z",
+  "updated": "2026-12-06T17:22:59.714Z",
   "channelId": "UCQZv6ak1WpuZLoqz0FT1aqg",
   "items": [
+    {
+      "id": "BUn8L6nrBYs",
+      "title": "Paladins vs Žraloci Hobby Ice 06.12.26",
+      "thumbnail": "https://i.ytimg.com/vi/BUn8L6nrBYs/mqdefault.jpg",
+      "isLive": true,
+      "publishedAt": "2026-12-06T16:14:21Z"
+    },
+    {
+      "id": "kJL7rwEKGCo",
+      "title": "DST vs GLA, KLASIK, 06. 12 .2026",
+      "thumbnail": "https://i.ytimg.com/vi/kJL7rwEKGCo/mqdefault.jpg",
+      "isLive": true,
+      "publishedAt": "2026-12-06T16:16:13Z"
+    },
+    {
+      "id": "gM6wdVe_CC4",
+      "title": "DST vs GLA, KLASIK, 06. 12 .2026",
+      "thumbnail": "https://i.ytimg.com/vi/gM6wdVe_CC4/mqdefault.jpg",
+      "isLive": false,
+      "publishedAt": "2026-12-06T16:05:49Z"
+    },
+    {
+      "id": "t7cmBcUrAFo",
+      "title": "Projektový ústav vs HC Strašáci, KLASIK, 06.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/t7cmBcUrAFo/mqdefault.jpg?v=a",
+      "isLive": false,
+      "publishedAt": "2026-12-06T14:37:32Z"
+    },
+    {
+      "id": "k5CWmwMfkks",
+      "title": "Wolves B vs Alligators Klasik 06.12.26",
+      "thumbnail": "https://i.ytimg.com/vi/k5CWmwMfkks/mqdefault.jpg?v=f",
+      "isLive": false,
+      "publishedAt": "2026-12-06T14:40:27Z"
+    },
     {
       "id": "3bpiAAX6Orw",
       "title": "Novinky ze světa PHM Cupu!",
@@ -15,41 +50,6 @@
       "thumbnail": "https://i.ytimg.com/vi/PKGlhg_BxQc/mqdefault.jpg",
       "isLive": false,
       "publishedAt": "2026-12-05T15:58:56Z"
-    },
-    {
-      "id": "IrDUba8p9Cc",
-      "title": "PHM Week recap 05.12.2026 - SPORT",
-      "thumbnail": "https://i.ytimg.com/vi/IrDUba8p9Cc/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-05T15:58:54Z"
-    },
-    {
-      "id": "PwrghYcxp1c",
-      "title": "PHM Week recap 05.12.2026 - KLASIK",
-      "thumbnail": "https://i.ytimg.com/vi/PwrghYcxp1c/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-05T15:58:53Z"
-    },
-    {
-      "id": "PK97g_6yFGY",
-      "title": "PHM Week recap 05.12.2026 - HOBBY ICE",
-      "thumbnail": "https://i.ytimg.com/vi/PK97g_6yFGY/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-05T15:58:50Z"
-    },
-    {
-      "id": "GmWkT_EWojw",
-      "title": "PHM Week recap 05.12.2026 - HOBBY FIRE",
-      "thumbnail": "https://i.ytimg.com/vi/GmWkT_EWojw/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-05T15:58:48Z"
-    },
-    {
-      "id": "ZrLhV2e1w9c",
-      "title": "Legio vs Justice FLLH 03.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/ZrLhV2e1w9c/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-04T09:27:04Z"
     }
   ]
 }
