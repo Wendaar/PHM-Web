@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-06T17:22:59.714Z",
+  "updated": "2026-12-06T23:30:33.314Z",
   "channelId": "UCQZv6ak1WpuZLoqz0FT1aqg",
   "items": [
     {
-      "id": "BUn8L6nrBYs",
-      "title": "Paladins vs Žraloci Hobby Ice 06.12.26",
-      "thumbnail": "https://i.ytimg.com/vi/BUn8L6nrBYs/mqdefault.jpg",
-      "isLive": true,
-      "publishedAt": "2026-12-06T16:14:21Z"
+      "id": "eE8rltjJmMY",
+      "title": "Foxes vs Raptors KLASIK 06.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/eE8rltjJmMY/mqdefault.jpg?v=6b15bade",
+      "isLive": false,
+      "publishedAt": "2026-12-06T19:09:17Z"
+    },
+    {
+      "id": "lascUHO1fvk",
+      "title": "Fanklub Lev vs Gladiators Kladno SPORT 06.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/lascUHO1fvk/mqdefault.jpg?v=6b15baad",
+      "isLive": false,
+      "publishedAt": "2026-12-06T19:00:13Z"
+    },
+    {
+      "id": "N-3HNmerWPQ",
+      "title": "Goats vs MyQ HOBBY FIRE 06.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/N-3HNmerWPQ/mqdefault.jpg?v=6b15ba7d",
+      "isLive": false,
+      "publishedAt": "2026-12-06T17:39:08Z"
     },
     {
       "id": "kJL7rwEKGCo",
-      "title": "DST vs GLA, KLASIK, 06. 12 .2026",
-      "thumbnail": "https://i.ytimg.com/vi/kJL7rwEKGCo/mqdefault.jpg",
-      "isLive": true,
+      "title": "Stars vs Gladiators KLASIK 06.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/kJL7rwEKGCo/mqdefault.jpg?v=6b15ba5c",
+      "isLive": false,
       "publishedAt": "2026-12-06T16:16:13Z"
     },
     {
-      "id": "gM6wdVe_CC4",
-      "title": "DST vs GLA, KLASIK, 06. 12 .2026",
-      "thumbnail": "https://i.ytimg.com/vi/gM6wdVe_CC4/mqdefault.jpg",
+      "id": "BUn8L6nrBYs",
+      "title": "Paladins vs Žraloci HOBBY ICE 06.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/BUn8L6nrBYs/mqdefault.jpg?v=6b15ba3e",
       "isLive": false,
-      "publishedAt": "2026-12-06T16:05:49Z"
+      "publishedAt": "2026-12-06T16:14:21Z"
     },
     {
       "id": "t7cmBcUrAFo",
-      "title": "Projektový ústav vs HC Strašáci, KLASIK, 06.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/t7cmBcUrAFo/mqdefault.jpg?v=a",
+      "title": "Strašáci vs PÚ KLASIK 06.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/t7cmBcUrAFo/mqdefault.jpg?v=6b15ba25",
       "isLive": false,
       "publishedAt": "2026-12-06T14:37:32Z"
     },
     {
       "id": "k5CWmwMfkks",
-      "title": "Wolves B vs Alligators Klasik 06.12.26",
-      "thumbnail": "https://i.ytimg.com/vi/k5CWmwMfkks/mqdefault.jpg?v=f",
+      "title": "Wolves B vs Alligators KLASIK 06.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/k5CWmwMfkks/mqdefault.jpg?v=6b15ba01",
       "isLive": false,
       "publishedAt": "2026-12-06T14:40:27Z"
-    },
-    {
-      "id": "3bpiAAX6Orw",
-      "title": "Novinky ze světa PHM Cupu!",
-      "thumbnail": "https://i.ytimg.com/vi/3bpiAAX6Orw/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-05T20:54:13Z"
-    },
-    {
-      "id": "PKGlhg_BxQc",
-      "title": "PHM Week recap 05.12.2026 - SUPER",
-      "thumbnail": "https://i.ytimg.com/vi/PKGlhg_BxQc/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-05T15:58:56Z"
     }
   ]
 }
