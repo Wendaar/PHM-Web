@@ -1,7 +1,35 @@
 {
-  "updated": "2026-12-07T05:47:51.902Z",
+  "updated": "2026-12-07T18:11:41.630Z",
   "channelId": "UCQZv6ak1WpuZLoqz0FT1aqg",
   "items": [
+    {
+      "id": "lascUHO1fvk",
+      "title": "Fanklub Lev vs Gladiators Kladno SPORT 06.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/lascUHO1fvk/mqdefault.jpg",
+      "isLive": false,
+      "publishedAt": "2026-12-07T08:34:09Z"
+    },
+    {
+      "id": "eE8rltjJmMY",
+      "title": "Foxes vs Raptors KLASIK 06.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/eE8rltjJmMY/mqdefault.jpg",
+      "isLive": false,
+      "publishedAt": "2026-12-07T08:33:47Z"
+    },
+    {
+      "id": "N-3HNmerWPQ",
+      "title": "Goats vs MyQ HOBBY FIRE 06.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/N-3HNmerWPQ/mqdefault.jpg",
+      "isLive": false,
+      "publishedAt": "2026-12-07T07:04:39Z"
+    },
+    {
+      "id": "kJL7rwEKGCo",
+      "title": "Stars vs Gladiators + Taste vs Gastoni KLASIK 06.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/kJL7rwEKGCo/mqdefault.jpg",
+      "isLive": false,
+      "publishedAt": "2026-12-07T07:03:31Z"
+    },
     {
       "id": "BUn8L6nrBYs",
       "title": "Paladins vs Žraloci HOBBY ICE 06.12.2026",
@@ -22,34 +50,6 @@
       "thumbnail": "https://i.ytimg.com/vi/k5CWmwMfkks/mqdefault.jpg",
       "isLive": false,
       "publishedAt": "2026-12-07T04:03:30Z"
-    },
-    {
-      "id": "eE8rltjJmMY",
-      "title": "Foxes vs Raptors KLASIK 06.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/eE8rltjJmMY/mqdefault.jpg?v=6b15bade",
-      "isLive": false,
-      "publishedAt": "2026-12-06T19:09:17Z"
-    },
-    {
-      "id": "lascUHO1fvk",
-      "title": "Fanklub Lev vs Gladiators Kladno SPORT 06.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/lascUHO1fvk/mqdefault.jpg?v=6b15baad",
-      "isLive": false,
-      "publishedAt": "2026-12-06T19:00:13Z"
-    },
-    {
-      "id": "N-3HNmerWPQ",
-      "title": "Goats vs MyQ HOBBY FIRE 06.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/N-3HNmerWPQ/mqdefault.jpg?v=6b15ba7d",
-      "isLive": false,
-      "publishedAt": "2026-12-06T17:39:08Z"
-    },
-    {
-      "id": "kJL7rwEKGCo",
-      "title": "Stars vs Gladiators KLASIK 06.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/kJL7rwEKGCo/mqdefault.jpg?v=6b15ba5c",
-      "isLive": false,
-      "publishedAt": "2026-12-06T16:16:13Z"
     }
   ]
 }
