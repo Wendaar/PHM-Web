@@ -1,7 +1,42 @@
 {
-  "updated": "2026-12-07T18:11:41.630Z",
+  "updated": "2026-12-08T06:10:48.054Z",
   "channelId": "UCQZv6ak1WpuZLoqz0FT1aqg",
   "items": [
+    {
+      "id": "B9PkN0bAcmE",
+      "title": "Goilden Bears Prague Pigeons B KLASIK 7.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/B9PkN0bAcmE/mqdefault.jpg?v=e",
+      "isLive": false,
+      "publishedAt": "2026-12-07T20:19:48Z"
+    },
+    {
+      "id": "7D-fL9BaSLg",
+      "title": "VIK - REG 7.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/7D-fL9BaSLg/mqdefault.jpg?v=c",
+      "isLive": false,
+      "publishedAt": "2026-12-07T20:03:33Z"
+    },
+    {
+      "id": "vHFkyrj0-zU",
+      "title": "HC Ducks Praha Sport vs Voholto Karlin SPORT 7.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/vHFkyrj0-zU/mqdefault.jpg?v=f",
+      "isLive": false,
+      "publishedAt": "2026-12-07T18:58:14Z"
+    },
+    {
+      "id": "Jzf6heUp83U",
+      "title": "SCO vs MEC, 07.12.2026, KLASIK, SPM Arena",
+      "thumbnail": "https://i.ytimg.com/vi/Jzf6heUp83U/mqdefault.jpg?v=f",
+      "isLive": false,
+      "publishedAt": "2026-12-07T18:48:20Z"
+    },
+    {
+      "id": "sx6HohPoiSQ",
+      "title": "PDG - CAR 7.12.2027",
+      "thumbnail": "https://i.ytimg.com/vi/sx6HohPoiSQ/mqdefault.jpg?v=c",
+      "isLive": false,
+      "publishedAt": "2026-12-07T18:40:13Z"
+    },
     {
       "id": "lascUHO1fvk",
       "title": "Fanklub Lev vs Gladiators Kladno SPORT 06.12.2026",
@@ -15,41 +50,6 @@
       "thumbnail": "https://i.ytimg.com/vi/eE8rltjJmMY/mqdefault.jpg",
       "isLive": false,
       "publishedAt": "2026-12-07T08:33:47Z"
-    },
-    {
-      "id": "N-3HNmerWPQ",
-      "title": "Goats vs MyQ HOBBY FIRE 06.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/N-3HNmerWPQ/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-07T07:04:39Z"
-    },
-    {
-      "id": "kJL7rwEKGCo",
-      "title": "Stars vs Gladiators + Taste vs Gastoni KLASIK 06.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/kJL7rwEKGCo/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-07T07:03:31Z"
-    },
-    {
-      "id": "BUn8L6nrBYs",
-      "title": "Paladins vs Žraloci HOBBY ICE 06.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/BUn8L6nrBYs/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-07T05:30:39Z"
-    },
-    {
-      "id": "t7cmBcUrAFo",
-      "title": "Strašáci vs PÚ KLASIK 06.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/t7cmBcUrAFo/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-07T04:08:40Z"
-    },
-    {
-      "id": "k5CWmwMfkks",
-      "title": "Wolves B vs Alligators KLASIK 06.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/k5CWmwMfkks/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-07T04:03:30Z"
     }
   ]
 }
