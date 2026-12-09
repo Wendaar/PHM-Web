@@ -1,11 +1,39 @@
 {
-  "updated": "2026-12-08T18:54:20.859Z",
+  "updated": "2026-12-09T03:58:50.227Z",
   "channelId": "UCQZv6ak1WpuZLoqz0FT1aqg",
   "items": [
     {
+      "id": "3foeoywKckQ",
+      "title": "Domynos vs Soldiers SUPER 08.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/3foeoywKckQ/mqdefault.jpg?v=6b1889d9",
+      "isLive": false,
+      "publishedAt": "2026-12-08T21:00:46Z"
+    },
+    {
+      "id": "xJj9Zszsx2k",
+      "title": "Rekreanti vs Stars KLASIK 08.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/xJj9Zszsx2k/mqdefault.jpg?v=6b1889b4",
+      "isLive": false,
+      "publishedAt": "2026-12-08T20:29:34Z"
+    },
+    {
+      "id": "xTUbYgMC4I4",
+      "title": "Pigeons vs ATTL SPORT 08.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/xTUbYgMC4I4/mqdefault.jpg?v=6b18898a",
+      "isLive": false,
+      "publishedAt": "2026-12-08T19:25:26Z"
+    },
+    {
+      "id": "0hMY5cJslMI",
+      "title": "KV Elektro vs Destroit HOBBY ICE 08.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/0hMY5cJslMI/mqdefault.jpg?v=6b18895b",
+      "isLive": false,
+      "publishedAt": "2026-12-08T18:54:55Z"
+    },
+    {
       "id": "Pocmxrs8vV4",
-      "title": "DKB vs MYQ, 08. 12. 2026, HOBBY FIRE, Icearena Kateřinky",
-      "thumbnail": "https://i.ytimg.com/vi/Pocmxrs8vV4/mqdefault.jpg?v=5",
+      "title": "Ducks B vs MyQ HOBBY FIRE 08.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/Pocmxrs8vV4/mqdefault.jpg?v=6b18891c",
       "isLive": false,
       "publishedAt": "2026-12-08T17:08:37Z"
     },
@@ -22,34 +50,6 @@
       "thumbnail": "https://i.ytimg.com/vi/7D-fL9BaSLg/mqdefault.jpg",
       "isLive": false,
       "publishedAt": "2026-12-08T09:06:42Z"
-    },
-    {
-      "id": "vHFkyrj0-zU",
-      "title": "Ducks Sport vs Voholto SPORT 07.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/vHFkyrj0-zU/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-08T09:03:25Z"
-    },
-    {
-      "id": "Jzf6heUp83U",
-      "title": "Scorpions vs Caesars KLASIK 07.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/Jzf6heUp83U/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-08T08:14:59Z"
-    },
-    {
-      "id": "sx6HohPoiSQ",
-      "title": "Dragons vs Car-Back KLASIK 07.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/sx6HohPoiSQ/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-08T07:48:09Z"
-    },
-    {
-      "id": "lascUHO1fvk",
-      "title": "Fanklub Lev vs Gladiators Kladno SPORT 06.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/lascUHO1fvk/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-07T08:34:09Z"
     }
   ]
 }
