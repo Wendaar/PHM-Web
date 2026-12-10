@@ -1,7 +1,35 @@
 {
-  "updated": "2026-12-09T17:43:59.742Z",
+  "updated": "2026-12-10T07:17:07.809Z",
   "channelId": "UCQZv6ak1WpuZLoqz0FT1aqg",
   "items": [
+    {
+      "id": "JGjlKZL1oI0",
+      "title": "Wolves B vs Gladiators KLASIK 09.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/JGjlKZL1oI0/mqdefault.jpg?v=6b19deb3",
+      "isLive": false,
+      "publishedAt": "2026-12-09T20:32:15Z"
+    },
+    {
+      "id": "Frjn43ydD-4",
+      "title": "Kosti vs Žižkov SUPER 09.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/Frjn43ydD-4/mqdefault.jpg?v=6b19de88",
+      "isLive": false,
+      "publishedAt": "2026-12-09T20:02:17Z"
+    },
+    {
+      "id": "4rH_1x_ekPw",
+      "title": "Strašáci vs Alligators KLASIK 09.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/4rH_1x_ekPw/mqdefault.jpg?v=6b19de52",
+      "isLive": false,
+      "publishedAt": "2026-12-09T19:03:01Z"
+    },
+    {
+      "id": "QgEjlfWXaa8",
+      "title": "Polar Bears vs Goats HOBBY FIRE 09.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/QgEjlfWXaa8/mqdefault.jpg?v=6b19de2a",
+      "isLive": false,
+      "publishedAt": "2026-12-09T18:41:05Z"
+    },
     {
       "id": "3foeoywKckQ",
       "title": "Domynos vs Soldiers SUPER 08.12.2026",
@@ -22,34 +50,6 @@
       "thumbnail": "https://i.ytimg.com/vi/xTUbYgMC4I4/mqdefault.jpg",
       "isLive": false,
       "publishedAt": "2026-12-09T08:53:56Z"
-    },
-    {
-      "id": "0hMY5cJslMI",
-      "title": "KV Elektro vs Destroit HOBBY ICE 08.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/0hMY5cJslMI/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-09T08:47:29Z"
-    },
-    {
-      "id": "Pocmxrs8vV4",
-      "title": "Ducks B vs MyQ HOBBY FIRE 08.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/Pocmxrs8vV4/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-09T05:39:36Z"
-    },
-    {
-      "id": "B9PkN0bAcmE",
-      "title": "Golden Bears vs Pigeons B KLASIK 07.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/B9PkN0bAcmE/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-08T10:11:59Z"
-    },
-    {
-      "id": "7D-fL9BaSLg",
-      "title": "Vikings vs Reindeers HOBBY ICE 07.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/7D-fL9BaSLg/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-08T09:06:42Z"
     }
   ]
 }
