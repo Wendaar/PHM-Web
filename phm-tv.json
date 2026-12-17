@@ -1,7 +1,35 @@
 {
-  "updated": "2026-12-17T18:47:32.978Z",
+  "updated": "2026-12-17T22:38:19.790Z",
   "channelId": "UCQZv6ak1WpuZLoqz0FT1aqg",
   "items": [
+    {
+      "id": "Yvun193IFgc",
+      "title": "Soldiers B vs Polar Bears HOBBY FIRE 17.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/Yvun193IFgc/mqdefault.jpg?v=e",
+      "isLive": false,
+      "publishedAt": "2026-12-17T21:01:24Z"
+    },
+    {
+      "id": "2v_0pkDUDic",
+      "title": "HC Traverzáci vs. Paladins",
+      "thumbnail": "https://i.ytimg.com/vi/2v_0pkDUDic/mqdefault.jpg?v=8",
+      "isLive": false,
+      "publishedAt": "2026-12-17T20:45:31Z"
+    },
+    {
+      "id": "1BCuSlD84RQ",
+      "title": "Ducks C vs Destroit HOBBY ICE 17.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/1BCuSlD84RQ/mqdefault.jpg?v=10",
+      "isLive": false,
+      "publishedAt": "2026-12-17T19:25:58Z"
+    },
+    {
+      "id": "cNGYT6lgCLI",
+      "title": "Puk Pak Pivo vs. HC Domynos",
+      "thumbnail": "https://i.ytimg.com/vi/cNGYT6lgCLI/mqdefault.jpg?v=10",
+      "isLive": false,
+      "publishedAt": "2026-12-17T19:10:17Z"
+    },
     {
       "id": "m9Jyb0NARAc",
       "title": "Heyoka vs Gladiators Kladno SPORT 16.12.2026",
@@ -22,34 +50,6 @@
       "thumbnail": "https://i.ytimg.com/vi/pFUFXUQ3tz0/mqdefault.jpg",
       "isLive": false,
       "publishedAt": "2026-12-17T09:42:46Z"
-    },
-    {
-      "id": "aB1DFyOH03Y",
-      "title": "Roosters vs Ducks Sport SPORT 16.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/aB1DFyOH03Y/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-17T09:03:02Z"
-    },
-    {
-      "id": "yHkS40yllVw",
-      "title": "Foxes vs Scorpions KLASIK 16.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/yHkS40yllVw/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-17T08:31:31Z"
-    },
-    {
-      "id": "VTtOQxARmIQ",
-      "title": "Goats vs Fotr HOBBY FIRE 16.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/VTtOQxARmIQ/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-17T08:13:35Z"
-    },
-    {
-      "id": "la6ytJFjwXc",
-      "title": "Caesars vs Dragons KLASIK 15.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/la6ytJFjwXc/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-16T10:23:46Z"
     }
   ]
 }
