@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-19T07:23:12.087Z",
+  "updated": "2026-12-19T13:27:55.307Z",
   "channelId": "UCQZv6ak1WpuZLoqz0FT1aqg",
   "items": [
+    {
+      "id": "0G_sNZDA1x0",
+      "title": "HC Traverzáci vs. Lokomotiv Partizanske",
+      "thumbnail": "https://i.ytimg.com/vi/0G_sNZDA1x0/mqdefault.jpg",
+      "isLive": true,
+      "publishedAt": "2026-12-19T12:54:01Z"
+    },
     {
       "id": "2v_0pkDUDic",
       "title": "Traverzáci vs Paladins HOBBY ICE 17.12.2026",
@@ -43,13 +50,6 @@
       "thumbnail": "https://i.ytimg.com/vi/JBNkDYbtX-Y/mqdefault.jpg",
       "isLive": false,
       "publishedAt": "2026-12-17T10:01:25Z"
-    },
-    {
-      "id": "pFUFXUQ3tz0",
-      "title": "Pigeons vs H.O.V.N.A. SPORT 16.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/pFUFXUQ3tz0/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-17T09:42:46Z"
     }
   ]
 }
