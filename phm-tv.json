@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-20T09:38:32.639Z",
+  "updated": "2026-12-20T15:30:08.225Z",
   "channelId": "UCQZv6ak1WpuZLoqz0FT1aqg",
   "items": [
+    {
+      "id": "EkicUGd9WU8",
+      "title": "Cheza vs Fešáci Sport 20.12.26",
+      "thumbnail": "https://i.ytimg.com/vi/EkicUGd9WU8/mqdefault.jpg",
+      "isLive": true,
+      "publishedAt": "2026-12-20T14:49:26Z"
+    },
+    {
+      "id": "TaIATxfOvMA",
+      "title": "Golden Bears vs Caesars KLASIK 20.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/TaIATxfOvMA/mqdefault.jpg",
+      "isLive": true,
+      "publishedAt": "2026-12-20T14:42:01Z"
+    },
     {
       "id": "0G_sNZDA1x0",
       "title": "HC Traverzáci vs. Lokomotiv Partizanske",
@@ -36,20 +50,6 @@
       "thumbnail": "https://i.ytimg.com/vi/cNGYT6lgCLI/mqdefault.jpg",
       "isLive": false,
       "publishedAt": "2026-12-18T08:57:10Z"
-    },
-    {
-      "id": "m9Jyb0NARAc",
-      "title": "Heyoka vs Gladiators Kladno SPORT 16.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/m9Jyb0NARAc/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-17T11:04:09Z"
-    },
-    {
-      "id": "JBNkDYbtX-Y",
-      "title": "Gastoni vs Rekreanti KLASIK 16.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/JBNkDYbtX-Y/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-17T10:01:25Z"
     }
   ]
 }
