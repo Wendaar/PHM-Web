@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-20T19:31:06.846Z",
+  "updated": "2026-12-20T22:59:59.494Z",
   "channelId": "UCQZv6ak1WpuZLoqz0FT1aqg",
   "items": [
     {
-      "id": "v44dR4chZ7w",
-      "title": "HC Rapors vs. Projektový ústav",
-      "thumbnail": "https://i.ytimg.com/vi/v44dR4chZ7w/mqdefault.jpg",
-      "isLive": true,
-      "publishedAt": "2026-12-20T18:53:44Z"
-    },
-    {
       "id": "PZFl3eP-__o",
-      "title": "Dragons vs Taste Klasik 20.12.26",
-      "thumbnail": "https://i.ytimg.com/vi/PZFl3eP-__o/mqdefault.jpg",
-      "isLive": true,
+      "title": "Dragons vs Taste KLASIK 20.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/PZFl3eP-__o/mqdefault.jpg?v=6b285a9d",
+      "isLive": false,
       "publishedAt": "2026-12-20T19:09:34Z"
     },
     {
+      "id": "v44dR4chZ7w",
+      "title": "Raptors vs PÚ KLASIK 20.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/v44dR4chZ7w/mqdefault.jpg?v=6b285a76",
+      "isLive": false,
+      "publishedAt": "2026-12-20T18:53:44Z"
+    },
+    {
       "id": "-9vWOTmG7gs",
-      "title": "Car-Back vs Winter Foxes Klasik 20.12.26",
-      "thumbnail": "https://i.ytimg.com/vi/-9vWOTmG7gs/mqdefault.jpg?v=f",
+      "title": "Car-Back vs Foxes KLASIK 20.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/-9vWOTmG7gs/mqdefault.jpg?v=6b285a58",
       "isLive": false,
       "publishedAt": "2026-12-20T17:44:40Z"
     },
     {
       "id": "2poJu-fjHy4",
       "title": "Scorpions B vs Žraloci HOBBY ICE 20.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/2poJu-fjHy4/mqdefault.jpg?v=c",
+      "thumbnail": "https://i.ytimg.com/vi/2poJu-fjHy4/mqdefault.jpg?v=6b285a39",
       "isLive": false,
       "publishedAt": "2026-12-20T17:43:19Z"
     },
     {
       "id": "C-VTcv3YwGw",
-      "title": "Kosti vs Wolves Super 20.12.26",
-      "thumbnail": "https://i.ytimg.com/vi/C-VTcv3YwGw/mqdefault.jpg?v=f",
+      "title": "Kosti vs Wolves SUPER 20.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/C-VTcv3YwGw/mqdefault.jpg?v=6b285a1b",
       "isLive": false,
       "publishedAt": "2026-12-20T16:10:35Z"
     },
     {
       "id": "3hwqgsixufk",
       "title": "Reindeers vs Spiders HOBBY ICE 20.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/3hwqgsixufk/mqdefault.jpg?v=e",
+      "thumbnail": "https://i.ytimg.com/vi/3hwqgsixufk/mqdefault.jpg?v=6b2859fe",
       "isLive": false,
       "publishedAt": "2026-12-20T16:15:23Z"
     },
     {
       "id": "EkicUGd9WU8",
-      "title": "Cheza vs Fešáci Sport 20.12.26",
-      "thumbnail": "https://i.ytimg.com/vi/EkicUGd9WU8/mqdefault.jpg?v=e",
+      "title": "Cheza vs Fešáci SPORT 20.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/EkicUGd9WU8/mqdefault.jpg?v=6b2859ec",
       "isLive": false,
       "publishedAt": "2026-12-20T14:49:26Z"
     }
