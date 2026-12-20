@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-20T15:30:08.225Z",
+  "updated": "2026-12-20T19:31:06.846Z",
   "channelId": "UCQZv6ak1WpuZLoqz0FT1aqg",
   "items": [
     {
+      "id": "v44dR4chZ7w",
+      "title": "HC Rapors vs. Projektový ústav",
+      "thumbnail": "https://i.ytimg.com/vi/v44dR4chZ7w/mqdefault.jpg",
+      "isLive": true,
+      "publishedAt": "2026-12-20T18:53:44Z"
+    },
+    {
+      "id": "PZFl3eP-__o",
+      "title": "Dragons vs Taste Klasik 20.12.26",
+      "thumbnail": "https://i.ytimg.com/vi/PZFl3eP-__o/mqdefault.jpg",
+      "isLive": true,
+      "publishedAt": "2026-12-20T19:09:34Z"
+    },
+    {
+      "id": "-9vWOTmG7gs",
+      "title": "Car-Back vs Winter Foxes Klasik 20.12.26",
+      "thumbnail": "https://i.ytimg.com/vi/-9vWOTmG7gs/mqdefault.jpg?v=f",
+      "isLive": false,
+      "publishedAt": "2026-12-20T17:44:40Z"
+    },
+    {
+      "id": "2poJu-fjHy4",
+      "title": "Scorpions B vs Žraloci HOBBY ICE 20.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/2poJu-fjHy4/mqdefault.jpg?v=c",
+      "isLive": false,
+      "publishedAt": "2026-12-20T17:43:19Z"
+    },
+    {
+      "id": "C-VTcv3YwGw",
+      "title": "Kosti vs Wolves Super 20.12.26",
+      "thumbnail": "https://i.ytimg.com/vi/C-VTcv3YwGw/mqdefault.jpg?v=f",
+      "isLive": false,
+      "publishedAt": "2026-12-20T16:10:35Z"
+    },
+    {
+      "id": "3hwqgsixufk",
+      "title": "Reindeers vs Spiders HOBBY ICE 20.12.2026",
+      "thumbnail": "https://i.ytimg.com/vi/3hwqgsixufk/mqdefault.jpg?v=e",
+      "isLive": false,
+      "publishedAt": "2026-12-20T16:15:23Z"
+    },
+    {
       "id": "EkicUGd9WU8",
       "title": "Cheza vs Fešáci Sport 20.12.26",
-      "thumbnail": "https://i.ytimg.com/vi/EkicUGd9WU8/mqdefault.jpg",
-      "isLive": true,
+      "thumbnail": "https://i.ytimg.com/vi/EkicUGd9WU8/mqdefault.jpg?v=e",
+      "isLive": false,
       "publishedAt": "2026-12-20T14:49:26Z"
-    },
-    {
-      "id": "TaIATxfOvMA",
-      "title": "Golden Bears vs Caesars KLASIK 20.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/TaIATxfOvMA/mqdefault.jpg",
-      "isLive": true,
-      "publishedAt": "2026-12-20T14:42:01Z"
-    },
-    {
-      "id": "0G_sNZDA1x0",
-      "title": "HC Traverzáci vs. Lokomotiv Partizanske",
-      "thumbnail": "https://i.ytimg.com/vi/0G_sNZDA1x0/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-20T02:39:56Z"
-    },
-    {
-      "id": "2v_0pkDUDic",
-      "title": "Traverzáci vs Paladins HOBBY ICE 17.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/2v_0pkDUDic/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-18T10:47:05Z"
-    },
-    {
-      "id": "Yvun193IFgc",
-      "title": "Soldiers B vs Polar Bears HOBBY FIRE 17.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/Yvun193IFgc/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-18T10:31:36Z"
-    },
-    {
-      "id": "1BCuSlD84RQ",
-      "title": "Ducks C vs Destroit HOBBY ICE 17.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/1BCuSlD84RQ/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-18T09:11:29Z"
-    },
-    {
-      "id": "cNGYT6lgCLI",
-      "title": "PUK PAK PIVO vs Domynos SUPER 17.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/cNGYT6lgCLI/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-18T08:57:10Z"
     }
   ]
 }
