@@ -1,7 +1,42 @@
 {
-  "updated": "2026-12-21T18:03:53.478Z",
+  "updated": "2026-12-22T00:55:07.777Z",
   "channelId": "UCQZv6ak1WpuZLoqz0FT1aqg",
   "items": [
+    {
+      "id": "Xzi2c08YKow",
+      "title": "PHM Week recap 21.12.2026 - SUPER",
+      "thumbnail": "https://i.ytimg.com/vi/Xzi2c08YKow/mqdefault.jpg",
+      "isLive": false,
+      "publishedAt": "2026-12-21T18:50:18Z"
+    },
+    {
+      "id": "oDIMms1mDz8",
+      "title": "PHM Week recap 21.12.2026 - SPORT",
+      "thumbnail": "https://i.ytimg.com/vi/oDIMms1mDz8/mqdefault.jpg",
+      "isLive": false,
+      "publishedAt": "2026-12-21T18:50:16Z"
+    },
+    {
+      "id": "7BLfOpmluDo",
+      "title": "PHM Week recap 21.12.2026 - KLASIK",
+      "thumbnail": "https://i.ytimg.com/vi/7BLfOpmluDo/mqdefault.jpg",
+      "isLive": false,
+      "publishedAt": "2026-12-21T18:50:14Z"
+    },
+    {
+      "id": "7A1LUAJjEF0",
+      "title": "PHM Week recap 21.12.2026 - HOBBY ICE",
+      "thumbnail": "https://i.ytimg.com/vi/7A1LUAJjEF0/mqdefault.jpg",
+      "isLive": false,
+      "publishedAt": "2026-12-21T18:50:12Z"
+    },
+    {
+      "id": "P4IbEF4ddnQ",
+      "title": "PHM Week recap 21.12.2026 - HOBBY FIRE",
+      "thumbnail": "https://i.ytimg.com/vi/P4IbEF4ddnQ/mqdefault.jpg",
+      "isLive": false,
+      "publishedAt": "2026-12-21T18:50:09Z"
+    },
     {
       "id": "PZFl3eP-__o",
       "title": "Dragons vs Taste KLASIK 20.12.2026",
@@ -15,41 +50,6 @@
       "thumbnail": "https://i.ytimg.com/vi/v44dR4chZ7w/mqdefault.jpg",
       "isLive": false,
       "publishedAt": "2026-12-21T08:37:52Z"
-    },
-    {
-      "id": "2poJu-fjHy4",
-      "title": "Scorpions B vs Žraloci HOBBY ICE 20.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/2poJu-fjHy4/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-21T07:13:31Z"
-    },
-    {
-      "id": "-9vWOTmG7gs",
-      "title": "Car-Back vs Foxes KLASIK 20.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/-9vWOTmG7gs/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-21T07:02:05Z"
-    },
-    {
-      "id": "C-VTcv3YwGw",
-      "title": "Kosti vs Wolves SUPER 20.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/C-VTcv3YwGw/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-21T05:49:15Z"
-    },
-    {
-      "id": "3hwqgsixufk",
-      "title": "Reindeers vs Spiders HOBBY ICE 20.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/3hwqgsixufk/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-21T05:35:42Z"
-    },
-    {
-      "id": "EkicUGd9WU8",
-      "title": "Cheza vs Fešáci SPORT 20.12.2026",
-      "thumbnail": "https://i.ytimg.com/vi/EkicUGd9WU8/mqdefault.jpg",
-      "isLive": false,
-      "publishedAt": "2026-12-21T04:22:28Z"
     }
   ]
 }
